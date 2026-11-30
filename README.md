@@ -1,4 +1,4 @@
-<img width="308" height="293" alt="tree of life 2026-11-19 - Plasma Physics" src="https://github.com/user-attachments/assets/4dddc076-d5b4-4d74-9988-5f4499826407" /> <img width="373" height="321" alt="aether3D toroid 2026-11-17 03_48_33" src="https://github.com/user-attachments/assets/d3b8c670-db5f-4420-977d-09a3d1fff2b1" /> <img width="288" height="290" alt="image(1)" src="https://github.com/user-attachments/assets/8a4da3de-79f0-4481-bc1d-47b93e9a9be2" />
+<img width="308" height="293" alt="tree of life 2026-11-19 - Plasma Physics" src="https://github.com/user-attachments/assets/4dddc076-d5b4-4d74-9988-5f4499826407" /> <img width="373" height="321" alt="aether3D toroid 2026-11-17 03_48_33" src="https://github.com/user-attachments/assets/d3b8c670-db5f-4420-977d-09a3d1fff2b1" />
 
 
 # vortex-automata
