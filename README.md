@@ -1,3 +1,6 @@
+<img width="308" height="293" alt="tree of life 2026-11-19 - Plasma Physics" src="https://github.com/user-attachments/assets/4dddc076-d5b4-4d74-9988-5f4499826407" /> <img width="373" height="321" alt="aether3D toroid 2026-11-17 03_48_33" src="https://github.com/user-attachments/assets/d3b8c670-db5f-4420-977d-09a3d1fff2b1" />
+
+
 # vortex-automata
 real-time 3D wave vortex automata integer D3Q19 with complex Klein-Gordon soliton  - toroidal vortex rings, Q-balls, phase-locked covalent vortex molecules, and bit-exact RGBA32I time reversal.
 
@@ -42,3 +45,10 @@ https://garacybe.github.io/vortex-automata/
 ## Quick Start
 
 No imports, build step, bundler, or server required. Download `index.html` and open it directly in any WebGL2-capable browser, or launch via GitHub Pages.
+
+<img width="308" height="293" alt="tree of life 2026-11-19 - Plasma Physics" src="https://github.com/user-attachments/assets/4dddc076-d5b4-4d74-9988-5f4499826407" /> <img width="373" height="321" alt="aether3D toroid 2026-11-17 03_48_33" src="https://github.com/user-attachments/assets/d3b8c670-db5f-4420-977d-09a3d1fff2b1" />
+ <img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/22002f02-641c-4fc6-a15c-4fb2de1f12ec" /><img width="345" height="352" alt="image(2)" src="https://github.com/user-attachments/assets/d0b80d50-baaa-4bfe-86c1-233b9c13668b" />
+
+<img width="412" height="362" alt="image(3)" src="https://github.com/user-attachments/assets/cd048cff-c517-427c-b88f-15fc98937986" />
+<img width="414" height="367" alt="image(4)" src="https://github.com/user-attachments/assets/2cfd8cd7-0696-483f-a4f3-db4661506b23" />
+<img width="288" height="290" alt="image(1)" src="https://github.com/user-attachments/assets/8a4da3de-79f0-4481-bc1d-47b93e9a9be2" />
